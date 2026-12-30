@@ -4,7 +4,7 @@
 
 This project explores the classification of fingerprint images into eight blood-group categories using Machine Learning algorithms.
 
-It uses image preprocessing and Histogram of Oriented Gradients (HOG) feature extraction to extract useful features from fingerprint images. Three machine learning algorithms — K-Nearest Neighbors (KNN), Random Forest, and Support Vector Machine (SVM) — are trained and evaluated to compare their classification performance.
+It uses image preprocessing and Histogram of Oriented Gradients (HOG) feature extraction to extract useful features from fingerprint images. Three machine learning algorithms. K-Nearest Neighbors (KNN), Random Forest, and Support Vector Machine (SVM) are trained and evaluated to compare their classification performance.
 
 ## Objectives
 
